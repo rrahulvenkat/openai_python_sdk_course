@@ -1,0 +1,6 @@
+openai>=3.76,<4
+python-dotenv
+httpx
+tiktoken
+ipykernel
+nbconvert
