@@ -1,0 +1,12 @@
+[
+  {"name": "Trailmate Bottle", "price": "$24", "facts": ["holds 750 ml", "stainless steel", "keeps drinks cold for 18 hours"]},
+  {"name": "Lumen Desk Lamp", "price": "$39", "facts": ["3 brightness levels", "USB-C powered", "folds flat"]},
+  {"name": "Nimbus Pillow", "price": "$55", "facts": ["memory foam", "washable cotton cover", "medium firmness"]},
+  {"name": "Kettle One", "price": "$48", "facts": ["1.7 litre capacity", "boils in 4 minutes", "switches off by itself"]},
+  {"name": "PocketScale", "price": "$15", "facts": ["weighs up to 5 kg", "accurate to 1 gram", "runs on 2 AAA batteries"]},
+  {"name": "Harbor Raincoat", "price": "$89", "facts": ["waterproof", "recycled polyester", "sizes XS to XXL"]},
+  {"name": "Quill Notebook", "price": "$12", "facts": ["160 dotted pages", "lies flat when open", "A5 size"]},
+  {"name": "Echo Trail Headphones", "price": "$79", "facts": ["30 hour battery", "Bluetooth 5.3", "weigh 190 grams"]},
+  {"name": "Sprout Herb Kit", "price": "$20", "facts": ["includes basil, mint and parsley seeds", "3 clay pots", "for indoor use"]},
+  {"name": "Rover Pet Bed", "price": "$45", "facts": ["for dogs up to 25 kg", "machine washable", "non-slip base"]}
+]

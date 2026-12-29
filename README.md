@@ -24,7 +24,7 @@ Status: ⬜ not started, 🔄 in progress, ✅ done
 
 | Week | Module | Main concepts | Build | Status |
 |---|---|---|---|---|
-| 4 | M04 Prompt and context engineering | Instructions, examples, trimming history, reasoning effort, prompt caching†, token counting†, a first small test set | Content generator with 10 test cases | ⬜ |
+| 4 | M04 Prompt and context engineering | Instructions, examples, trimming history, reasoning effort, prompt caching, token counting†, a first small test set | [Content generator with 10 test cases](m04_prompt_engineering/README.md) | 🔄 |
 | 5 | M05 Structured outputs | JSON Schema, Pydantic, validation, retrying bad output | Data extraction app | ⬜ |
 | 6 | M06 Function calling and tools | Tool schemas, the tool loop, tool errors, safe execution; built-in web search, file search and code interpreter† | Tool-using assistant | ⬜ |
 | 7 | M07 Streaming and async | Stream events, `AsyncOpenAI`, concurrency limits | Streaming chatbot | ⬜ |
