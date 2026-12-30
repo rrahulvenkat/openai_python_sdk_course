@@ -25,7 +25,7 @@ Status: ⬜ not started, 🔄 in progress, ✅ done
 | Week | Module | Main concepts | Build | Status |
 |---|---|---|---|---|
 | 4 | M04 Prompt and context engineering | Instructions, examples, trimming history, reasoning effort, prompt caching, token counting†, a first small test set | [Content generator with 10 test cases](m04_prompt_engineering/README.md) | 🔄 |
-| 5 | M05 Structured outputs | JSON Schema, Pydantic, validation, retrying bad output | Data extraction app | ⬜ |
+| 5 | M05 Structured outputs | JSON Schema, Pydantic, validation, retrying bad output | [Invoice data extractor](m05_structured_outputs/README.md) | 🔄 |
 | 6 | M06 Function calling and tools | Tool schemas, the tool loop, tool errors, safe execution; built-in web search, file search and code interpreter† | Tool-using assistant | ⬜ |
 | 7 | M07 Streaming and async | Stream events, `AsyncOpenAI`, concurrency limits | Streaming chatbot | ⬜ |
 | 8 | M08 Multimodal and files | Image input, audio, image generation†, Files API and large uploads† | Image and voice assistant | ⬜ |
@@ -59,6 +59,8 @@ checked on 27 December 2026:
 
 - **Conversation state (M03):** no `previous_response_id` or `conversation`. Send the
   history yourself.
+- **Structured outputs (M05):** schemas worked in our tests of the Responses API, but
+  Ollama's docs don't list them there. `:cloud` models don't support them.
 - **Tools (M06):** `tool_choice` is not supported, so you can't force a tool call.
 - **Images (M08):** base64 only, no image URLs.
 - **Context size (M09):** can't be set through the OpenAI SDK. Set it in a Modelfile.
